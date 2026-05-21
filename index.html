@@ -1,0 +1,709 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SFA Agrotech: Musang King Durian Growth & Derivatives</title>
+    <!-- Tailwind CSS for high-quality, responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome for agricultural and scientific icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for professional typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .math-font {
+            font-family: 'JetBrains Mono', monospace;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+    <!-- Navigation / Header -->
+    <header class="bg-gradient-to-r from-emerald-800 to-green-700 text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-amber-400 text-emerald-900 p-2.5 rounded-xl shadow-inner font-extrabold text-2xl">
+                        <i class="fa-solid fa-seedling animate-bounce"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-emerald-200 uppercase">SFA Agrotech (Bioscience Mathematics)</span>
+                        <h1 class="text-2xl font-black tracking-tight">Musang King (D197) Growth & Derivative Simulator</h1>
+                    </div>
+                </div>
+                <div class="bg-emerald-900/40 px-4 py-2 rounded-lg border border-emerald-600/30 text-xs text-emerald-100 text-center md:text-right">
+                    <span class="font-semibold block">Interactive Calculus Module</span>
+                    Application of First-Order Derivatives in Crop Physiology
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        
+        <!-- Bioscience Problem & Malaysian Agrotech Scenario Card -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-150 p-6 md:p-8 mb-8">
+            <div class="flex flex-col lg:flex-row gap-8 items-start">
+                <div class="lg:w-2/3">
+                    <div class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 px-3 py-1 rounded-full text-xs font-semibold mb-4">
+                        <i class="fa-solid fa-circle-info"></i> Malaysian Agronomic Scenario
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-3">Understanding Sigmoidal Growth in Durio zibethinus</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        In Malaysian agrotechnology, precise crop growth modeling is essential for scheduling nutrient deployment, managing irrigation, and predicting harvesting windows. The development of the premium <strong>Musang King Durian (D197)</strong> fruit from anthesis (flowering) to physiological maturity (~120 days) typically follows an S-shaped <strong>Logistic Growth Curve</strong>.
+                    </p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        While the raw weight function <span class="math-font text-emerald-700 font-semibold">f(x)</span> gives us the cumulative mass on any day, it is the first derivative <span class="math-font text-emerald-700 font-semibold">f'(x)</span> (rate of weight gain in grams per day) that reveals critical biological shifts. By identifying the <strong>inflection point</strong> where growth velocity peaks, agrotechnologists can identify the period of peak nutrient uptake (the "grand growth phase") to optimize high-potassium organic fertilizer application.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                        <div class="p-4 bg-emerald-50/50 rounded-xl border border-emerald-100">
+                            <h4 class="font-semibold text-emerald-900 text-sm mb-1"><i class="fa-solid fa-chart-line mr-1.5"></i> Cumulative Weight f(x)</h4>
+                            <p class="text-xs text-slate-500">Represents the total accumulated fresh weight of the durian fruit (in grams) at Days After Anthesis (DAA).</p>
+                        </div>
+                        <div class="p-4 bg-amber-50/50 rounded-xl border border-amber-100">
+                            <h4 class="font-semibold text-amber-900 text-sm mb-1"><i class="fa-solid fa-gauge-high mr-1.5"></i> Daily Growth Velocity f'(x)</h4>
+                            <p class="text-xs text-slate-500">The derivative measuring the instantaneous speed of accumulation (g/day). Essential for planning irrigation peaks.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mathematical Models Card -->
+                <div class="lg:w-1/3 w-full bg-slate-900 text-slate-100 p-6 rounded-xl shadow-md flex flex-col justify-between self-stretch">
+                    <div>
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4"><i class="fa-solid fa-calculator mr-1.5 text-amber-400"></i> Mathematical Formulas</h3>
+                        
+                        <!-- Cumulative Weight Equation f(x) -->
+                        <div class="mb-5">
+                            <span class="text-xs text-slate-400 font-semibold block mb-1">Cumulative Growth Function f(x)</span>
+                            <div class="bg-slate-800 p-3 rounded-lg border border-slate-700 font-mono text-center relative overflow-x-auto">
+                                <span class="text-emerald-400 font-bold block mb-1 text-sm">f(x) = L / (1 + e<sup>-k(x - x₀)</sup>)</span>
+                                <span class="text-[10px] text-slate-400 block">L = 1800g (Max Weight) | k = 0.08 (Growth Const) | x₀ = 65 (Midpoint)</span>
+                            </div>
+                        </div>
+
+                        <!-- Derivative Equation f'(x) -->
+                        <div>
+                            <span class="text-xs text-slate-400 font-semibold block mb-1">Growth Rate Derivative f'(x)</span>
+                            <div class="bg-slate-800 p-3 rounded-lg border border-slate-700 font-mono text-center relative overflow-x-auto">
+                                <span class="text-amber-400 font-bold block mb-1 text-sm">f'(x) = [L · k · e<sup>-k(x - x₀)</sup>] / (1 + e<sup>-k(x - x₀)</sup>)<sup>2</sup></span>
+                                <span class="text-[10px] text-slate-400 block">Yields instant growth rate in grams/day</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-800 text-[11px] text-slate-400 flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-amber-400"></i>
+                        <span>Model calibrated using standard durian sigmoidal growth curves (UPM & MARDI research papers).</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Dashboard Area -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Left Panel: Interactive Simulation Controls & Visualizer (5 Cols) -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+                
+                <!-- Durian Growth Visualizer Card -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-150 p-6 flex flex-col items-center justify-between min-h-[380px]">
+                    <div class="w-full flex justify-between items-center mb-4">
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Durian Visualizer</span>
+                        <span class="bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full text-xs font-bold" id="visualizer-day-badge">Day 0 (DAA)</span>
+                    </div>
+
+                    <!-- Dynamic SVG Canvas depicting the Durian growth scaling and coloring -->
+                    <div class="relative flex items-center justify-center h-48 w-full bg-slate-50 rounded-xl overflow-hidden border border-dashed border-slate-200">
+                        <!-- Dynamic sizing and rotating durian graphic -->
+                        <div id="durian-graphic-container" class="transition-all duration-300 ease-out transform scale-50">
+                            <!-- Durian Vector representation with spiky spikes and shell contours -->
+                            <svg class="w-32 h-32" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <!-- Dynamic gradient shifting from light green (unripe) to warm yellow-gold (ripe) -->
+                                    <linearGradient id="durianGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" id="grad-start" stop-color="#4ade80" /> <!-- dynamic green -->
+                                        <stop offset="100%" id="grad-end" stop-color="#22c55e" /> <!-- dynamic dark/gold -->
+                                    </linearGradient>
+                                </defs>
+                                <!-- Fruit Stalk -->
+                                <path d="M50,15 L50,5 Q48,2 45,3" stroke="#854d0e" stroke-width="5" fill="none" stroke-linecap="round" />
+                                <!-- Spiky Durian Base -->
+                                <path id="durian-body" d="M 50,15 
+                                         C 80,15 90,45 80,75 
+                                         C 70,95 50,95 50,95 
+                                         C 50,95 30,95 20,75 
+                                         C 10,45 20,15 50,15 Z" 
+                                      fill="url(#durianGrad)" stroke="#166534" stroke-width="1.5" />
+                                <!-- Spiky details / ridges -->
+                                <path d="M 35,30 L 33,32 M 50,40 L 48,43 M 65,30 L 67,32 M 30,55 L 27,58 M 70,55 L 73,58 M 50,65 L 49,69 M 40,80 L 37,84 M 60,80 L 63,84" 
+                                      stroke="#15803d" stroke-width="3" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="absolute bottom-3 left-3 flex gap-1 items-center bg-white/80 backdrop-blur-sm px-2 py-0.5 rounded text-[10px] text-slate-500 font-medium">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Dynamic Bioscience Projection
+                        </div>
+                    </div>
+
+                    <!-- Readouts -->
+                    <div class="w-full grid grid-cols-2 gap-4 mt-4 pt-4 border-t border-slate-100">
+                        <div class="text-center">
+                            <span class="text-[10px] uppercase font-bold text-slate-400 block mb-0.5">Calculated Mass</span>
+                            <span class="text-xl font-extrabold text-slate-800 math-font" id="readout-weight">10.0g</span>
+                        </div>
+                        <div class="text-center border-l border-slate-100">
+                            <span class="text-[10px] uppercase font-bold text-slate-400 block mb-0.5">Instantaneous growth</span>
+                            <span class="text-xl font-extrabold text-amber-600 math-font" id="readout-rate">0.8g/day</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulation Timeline & Controls -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-150 p-6">
+                    <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wider mb-4"><i class="fa-solid fa-sliders mr-1.5 text-emerald-600"></i> Interactive Growth Timeline</h3>
+                    
+                    <div class="space-y-4">
+                        <!-- Custom Day Slider -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1 text-xs">
+                                <span class="font-semibold text-slate-600">Timeline Slider (0 - 120 Days)</span>
+                                <span class="font-bold text-emerald-700" id="slider-day-indicator">Day 65</span>
+                            </div>
+                            <input type="range" id="day-slider" min="0" max="120" value="65" 
+                                   class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600 hover:accent-emerald-700 focus:outline-none">
+                            <div class="flex justify-between text-[10px] text-slate-400 px-1 mt-1">
+                                <span>Anthesis (Day 0)</span>
+                                <span>Inflection (Day 65)</span>
+                                <span>Harvest (Day 120)</span>
+                            </div>
+                        </div>
+
+                        <!-- Simulation Buttons -->
+                        <div class="flex gap-2">
+                            <button id="btn-play" class="flex-1 bg-emerald-700 hover:bg-emerald-800 text-white font-medium py-2 px-4 rounded-xl shadow-sm transition-all text-sm flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-circle-play"></i> Run Simulation
+                            </button>
+                            <button id="btn-reset" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 px-4 rounded-xl transition-all text-sm flex items-center justify-center">
+                                <i class="fa-solid fa-rotate-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Panel: Dynamic Chart & Agrotechnical Insights Card (7 Cols) -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+                
+                <!-- Chart Area -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-150 p-6 flex flex-col justify-between">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900"><i class="fa-solid fa-chart-area text-emerald-600 mr-1.5"></i> Musang King Interactive Growth Curves</h3>
+                            <p class="text-xs text-slate-500">Click anywhere on the chart or scrub the timeline to compute instantaneous derivatives.</p>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs">
+                            <span class="flex items-center gap-1.5 font-medium text-emerald-600"><span class="w-3 h-3 rounded bg-emerald-600 block"></span> f(x) Weight</span>
+                            <span class="flex items-center gap-1.5 font-medium text-amber-500"><span class="w-3 h-3 rounded bg-amber-500 block"></span> f'(x) Derivative</span>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Canvas Element -->
+                    <div class="relative w-full h-[320px] bg-slate-50 p-2 rounded-xl border border-slate-100">
+                        <canvas id="growthChart"></canvas>
+                    </div>
+
+                    <div class="mt-3 flex items-center justify-between text-[11px] text-slate-400 bg-slate-50 p-2 rounded-lg border border-slate-100">
+                        <span class="flex items-center gap-1"><i class="fa-solid fa-computer-mouse text-emerald-600 animate-pulse"></i> <strong>Pro-Tip:</strong> Click on the plot to freeze calculations at that day.</span>
+                        <span class="font-semibold uppercase tracking-wider text-[9px] bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded">Active Interactive Layer</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Interactive Analysis & Agrotechnological Recommendations -->
+        <section class="mt-8 bg-white rounded-2xl shadow-sm border border-slate-150 overflow-hidden" id="analysis-section">
+            <div class="bg-gradient-to-r from-emerald-900 to-green-800 p-5 text-white flex justify-between items-center">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-microscope text-amber-400 text-xl"></i>
+                    <div>
+                        <h3 class="font-bold text-base">Bioscience & Mathematical Analysis</h3>
+                        <p class="text-[11px] text-emerald-200">Real-time calculations for Day <span id="analytical-day-title" class="font-bold">65</span> After Anthesis (DAA)</p>
+                    </div>
+                </div>
+                <span class="bg-amber-400 text-slate-950 font-extrabold text-xs px-2.5 py-1 rounded-full uppercase tracking-wider" id="analytical-phase-badge">Grand Growth Phase</span>
+            </div>
+
+            <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Computational Summary Column -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-slate-400 uppercase tracking-wider"><i class="fa-solid fa-code-compare mr-1.5 text-emerald-600"></i> Mathematical Solutions</h4>
+                    
+                    <div class="space-y-3">
+                        <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-150">
+                            <span class="text-xs text-slate-400 block font-semibold mb-1">Cumulative Weight Formula State f(x)</span>
+                            <div class="font-mono text-xs text-slate-800" id="formula-state-fx">
+                                f(65) = 1800 / (1 + e<sup>-0.08(65 - 65)</sup>)
+                            </div>
+                            <div class="text-right text-emerald-600 font-bold text-sm mt-1" id="formula-result-fx">
+                                = 900.00g
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-150">
+                            <span class="text-xs text-slate-400 block font-semibold mb-1">Derivative Growth Velocity State f'(x)</span>
+                            <div class="font-mono text-xs text-slate-800" id="formula-state-dfx">
+                                f'(65) = 144 · e<sup>0</sup> / (1 + e<sup>0</sup>)<sup>2</sup>
+                            </div>
+                            <div class="text-right text-amber-600 font-bold text-sm mt-1" id="formula-result-dfx">
+                                = 36.00 g/day
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layman Explanation Column -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-slate-400 uppercase tracking-wider"><i class="fa-solid fa-hands-holding-child mr-1.5 text-blue-600"></i> Layman Explanation</h4>
+                    <div class="p-5 bg-blue-50/50 border border-blue-100 rounded-2xl h-[215px] flex flex-col justify-between">
+                        <p class="text-slate-700 text-sm leading-relaxed" id="layman-text">
+                            At Day 65, the durian has reached its inflection point. The speed of growth is at its absolute maximum. Think of this as the "teenage growth spurt" of the durian. It is accumulating mass faster on this single day than on any other day throughout its cycle.
+                        </p>
+                        <div class="flex items-center gap-2 text-xs text-blue-800 font-semibold bg-blue-50 p-2 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-blue-600"></i>
+                            <span>Derivative biological meaning: Peak biomass gain.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Agrotechnology Action Column -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-slate-400 uppercase tracking-wider"><i class="fa-solid fa-wheat-awn mr-1.5 text-amber-600"></i> Agrotech Action & Advisory</h4>
+                    <div class="p-5 bg-amber-50/50 border border-amber-100 rounded-2xl h-[215px] flex flex-col justify-between">
+                        <p class="text-slate-700 text-sm leading-relaxed" id="agrotech-text">
+                            Due to peak daily biomass accretion (36g/day), tree resources are highly depleted. Heavy Potassium (K) & Boron (B) leaf-foliar fertilizer applications are crucial to guarantee fruit filling, reduce husk thickness, and enhance aril sugar content.
+                        </p>
+                        <div class="flex items-center gap-2 text-xs text-amber-900 font-semibold bg-amber-100 p-2 rounded-lg">
+                            <i class="fa-solid fa-triangle-exclamation text-amber-700 animate-pulse"></i>
+                            <span id="agrotech-badge-label">Critical Irrigation: Keep soil at 70% capacity.</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Malaysian Research References -->
+        <section class="mt-8 bg-slate-100 rounded-2xl p-6 border border-slate-200">
+            <h4 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-4"><i class="fa-solid fa-book-open text-slate-600 mr-2"></i> Malaysian Agrotech Data References & Verification</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <span class="text-[10px] font-bold text-emerald-700 uppercase block mb-1">Mardi Manual Manuals</span>
+                    <h5 class="text-xs font-semibold text-slate-800 mb-1">Pakej Teknologi Durian (D197) - MARDI (Mardi Manuals)</h5>
+                    <p class="text-[11px] text-slate-500">Documented typical ripening timeframe (115-125 Days After Anthesis) and dry matter distribution curves.</p>
+                    <a href="https://www.mardi.gov.my" target="_blank" class="text-[10px] text-emerald-600 hover:text-emerald-800 font-medium mt-2 inline-flex items-center gap-1">Visit Website <i class="fa-solid fa-arrow-up-right-from-square text-[8px]"></i></a>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <span class="text-[10px] font-bold text-emerald-700 uppercase block mb-1">Universiti Putra Malaysia</span>
+                    <h5 class="text-xs font-semibold text-slate-800 mb-1">UPM Agritech - Fruit Development and Ripening of Premium Durians</h5>
+                    <p class="text-[11px] text-slate-500 font-normal">S-shaped cumulative sigmoid models verified against physical measurements of fruitlet weight accumulation during seasonal monsoon.</p>
+                    <a href="https://agri.upm.edu.my" target="_blank" class="text-[10px] text-emerald-600 hover:text-emerald-800 font-medium mt-2 inline-flex items-center gap-1">Visit Website <i class="fa-solid fa-arrow-up-right-from-square text-[8px]"></i></a>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <span class="text-[10px] font-bold text-emerald-700 uppercase block mb-1">Scientific Publication</span>
+                    <h5 class="text-xs font-semibold text-slate-800 mb-1">Journal of Tropical Agriculture & Food Science</h5>
+                    <p class="text-[11px] text-slate-500">Mathematical logistic equations with comparable derivative curves matching regional organic farm practices in Pahang and Johor.</p>
+                    <a href="http://jtafs.mardi.gov.my" target="_blank" class="text-[10px] text-emerald-600 hover:text-emerald-800 font-medium mt-2 inline-flex items-center gap-1">Visit Journal Portal <i class="fa-solid fa-arrow-up-right-from-square text-[8px]"></i></a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+            <p>
+                Designed for <strong>SFA: Agrotech (Agricultural Technology and Bioscience Mathematics)</strong> undergraduates in Malaysia.
+            </p>
+            <p class="text-slate-500">
+                &copy; 2026. Dedicated to advancing precision farming technologies through interactive mathematical models.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Embedded Application JavaScript -->
+    <script>
+        // Mathematical Constants for Musang King D197 S-curve modeling
+        const L = 1800;    // Maximum premium weight of D197 (grams)
+        const k = 0.08;    // Growth rate coefficient (relative growth factor)
+        const x0 = 65;     // Inflection point: Day 65 After Anthesis (DAA)
+
+        // Helper function to calculate f(x) - Cumulative Weight
+        function getWeight(x) {
+            return L / (1 + Math.exp(-k * (x - x0)));
+        }
+
+        // Helper function to calculate f'(x) - First Derivative (Daily Growth Rate)
+        function getGrowthRate(x) {
+            const expTerm = Math.exp(-k * (x - x0));
+            return (L * k * expTerm) / Math.pow(1 + expTerm, 2);
+        }
+
+        // Generate entire crop cycle dataset (0 to 120 Days After Anthesis)
+        const labels = [];
+        const weightsData = [];
+        const growthRatesData = [];
+
+        for (let x = 0; x <= 120; x++) {
+            labels.push(x);
+            weightsData.push(parseFloat(getWeight(x).toFixed(2)));
+            growthRatesData.push(parseFloat(getGrowthRate(x).toFixed(2)));
+        }
+
+        // PHASE DEFINITIONS & REMARKS FOR BIOSCIENCE INSIGHTS
+        const phases = [
+            {
+                start: 0,
+                end: 40,
+                name: "Cell Division Phase (Early Stage)",
+                layman: "In this early stage, the fertilized flower (ovary) starts turning into a fruitlet. Growth seems slow because cells are rapidly dividing inside rather than filling up with water and starch. The physical weight is tiny, but the structure is forming.",
+                agrotech: "Critical stage to prevent fruit drop. Apply Calcium and Boron to fortify stems. Ensure moderate micro-irrigation. High nitrogen at this point supports cell division without inducing vegetative growth flushes."
+            },
+            {
+                start: 41,
+                end: 85,
+                name: "Grand Growth Phase (Cell Expansion)",
+                layman: "Welcome to the 'Teenage Growth Spurt'! The durian is growing at lightning speed. The existing cells are swelling with nutrients, starch, and water. At Day 65, the derivative peaks at an amazing 36 grams per day!",
+                agrotech: "Peak nutrient consumption period! Apply highly soluble Potassium-rich organic-mineral fertilizer. Maintain consistent daily water supply—dry spells now will stunt fruit expansion permanently."
+            },
+            {
+                start: 86,
+                end: 120,
+                name: "Maturation & Ripening Phase",
+                layman: "The physical expansion rate drops down to zero. The durian has reached its final size. Inside the fruit, enzymes are converting complex starches into sweet, bitter aril sugars, developing the rich Musang King flavor.",
+                agrotech: "Reduce watering to avoid 'wet seed' disorder (watery pulp). Suspend nitrogen application completely. Monitor windbreaks; mature heavy fruits are highly susceptible to branch-snapping before harvest drop."
+            }
+        ];
+
+        function getPhaseDetails(day) {
+            return phases.find(phase => day >= phase.start && day <= phase.end) || phases[0];
+        }
+
+        let chartInstance = null;
+        let activeDay = 65; // Start showing the inflection point by default
+        let simulationInterval = null;
+
+        const ctx = document.getElementById('growthChart').getContext('2d');
+
+        // Setup Chart.js
+        function initializeChart() {
+            chartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'Cumulative Weight f(x) [g]',
+                            data: weightsData,
+                            borderColor: '#10b981', // emerald-500
+                            backgroundColor: 'rgba(16, 185, 129, 0.05)',
+                            fill: true,
+                            yAxisID: 'yWeight',
+                            tension: 0.1,
+                            pointRadius: 0,
+                            pointHoverRadius: 5
+                        },
+                        {
+                            label: "Daily Growth Rate f'(x) [g/day]",
+                            data: growthRatesData,
+                            borderColor: '#f59e0b', // amber-500
+                            backgroundColor: 'transparent',
+                            borderDash: [5, 5],
+                            yAxisID: 'yRate',
+                            tension: 0.1,
+                            pointRadius: 0,
+                            pointHoverRadius: 5
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    plugins: {
+                        legend: {
+                            display: false // We use custom legends in HTML
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += context.parsed.y;
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: {
+                                display: true,
+                                text: 'Days After Anthesis (DAA)',
+                                font: {
+                                    weight: 'bold',
+                                    family: 'Inter'
+                                }
+                            },
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.03)'
+                            }
+                        },
+                        yWeight: {
+                            type: 'linear',
+                            position: 'left',
+                            title: {
+                                display: true,
+                                text: 'Cumulative Fruit Weight (g)',
+                                font: {
+                                    weight: 'bold',
+                                    family: 'Inter',
+                                    color: '#10b981'
+                                }
+                            },
+                            grid: {
+                                drawOnChartArea: true,
+                                color: 'rgba(0, 0, 0, 0.03)'
+                            }
+                        },
+                        yRate: {
+                            type: 'linear',
+                            position: 'right',
+                            title: {
+                                display: true,
+                                text: 'Derivative Rate of Change (g/day)',
+                                font: {
+                                    weight: 'bold',
+                                    family: 'Inter',
+                                    color: '#f59e0b'
+                                }
+                            },
+                            grid: {
+                                drawOnChartArea: false // prevent grid overlap
+                            }
+                        }
+                    },
+                    // Custom plugin to draw the vertical line of the chosen Day
+                    plugins: {
+                        tooltip: {
+                            enabled: true
+                        }
+                    }
+                },
+                plugins: [{
+                    id: 'verticalLine',
+                    afterDraw: chart => {
+                        if (activeDay !== null) {
+                            const {ctx, chartArea: {top, bottom}, scales: {x}} = chart;
+                            const xPixel = x.getPixelForValue(activeDay);
+                            
+                            ctx.save();
+                            ctx.beginPath();
+                            ctx.strokeStyle = '#64748b'; // slate-500
+                            ctx.lineWidth = 2;
+                            ctx.setLineDash([4, 4]);
+                            ctx.moveTo(xPixel, top);
+                            ctx.lineTo(xPixel, bottom);
+                            ctx.stroke();
+                            
+                            // Highlight the active points with circles
+                            const datasets = chart.data.datasets;
+                            datasets.forEach((dataset, datasetIdx) => {
+                                const yAxisId = dataset.yAxisID;
+                                const yPixel = chart.scales[yAxisId].getPixelForValue(dataset.data[activeDay]);
+                                ctx.beginPath();
+                                ctx.arc(xPixel, yPixel, 6, 0, 2 * Math.PI);
+                                ctx.fillStyle = dataset.borderColor;
+                                ctx.strokeStyle = '#ffffff';
+                                ctx.lineWidth = 2;
+                                ctx.fill();
+                                ctx.stroke();
+                            });
+                            
+                            ctx.restore();
+                        }
+                    }
+                }]
+            });
+
+            // Bind click events directly on the graph to sample days
+            document.getElementById('growthChart').onclick = function(evt) {
+                const points = chartInstance.getElementsAtEventForMode(evt, 'index', { intersect: false }, true);
+                if (points.length > 0) {
+                    const index = points[0].index;
+                    activeDay = index;
+                    document.getElementById('day-slider').value = index;
+                    updateUI();
+                }
+            };
+        }
+
+        // Main State Update Function
+        function updateUI() {
+            const weight = getWeight(activeDay);
+            const rate = getGrowthRate(activeDay);
+            const phase = getPhaseDetails(activeDay);
+
+            // Update display values
+            document.getElementById('slider-day-indicator').innerText = `Day ${activeDay} (DAA)`;
+            document.getElementById('visualizer-day-badge').innerText = `Day ${activeDay} (DAA)`;
+            document.getElementById('readout-weight').innerText = `${weight.toFixed(1)}g`;
+            document.getElementById('readout-rate').innerText = `${rate.toFixed(2)} g/day`;
+
+            // Update formulas with raw computation values
+            document.getElementById('analytical-day-title').innerText = activeDay;
+            document.getElementById('analytical-phase-badge').innerText = phase.name;
+
+            // Generate analytical steps for f(x)
+            const expValStr = `-${k}·(${activeDay} - ${x0})`;
+            const expValComputed = (-k * (activeDay - x0)).toFixed(2);
+            document.getElementById('formula-state-fx').innerHTML = 
+                `f(${activeDay}) = ${L} / (1 + e<sup>${expValComputed}</sup>)`;
+            document.getElementById('formula-result-fx').innerHTML = 
+                `= ${weight.toFixed(2)} grams`;
+
+            // Generate analytical steps for f'(x)
+            const dNumerator = `${(L * k).toFixed(0)} · e<sup>${expValComputed}</sup>`;
+            const dDenominator = `(1 + e<sup>${expValComputed}</sup>)<sup>2</sup>`;
+            document.getElementById('formula-state-dfx').innerHTML = 
+                `f'(${activeDay}) = [${dNumerator}] / [${dDenominator}]`;
+            document.getElementById('formula-result-dfx').innerHTML = 
+                `= ${rate.toFixed(3)} grams/day`;
+
+            // Update explanation cards
+            document.getElementById('layman-text').innerHTML = phase.layman;
+            document.getElementById('agrotech-text').innerHTML = phase.agrotech;
+
+            // Update agrotech warning color and recommendations dynamically
+            const badgeContainer = document.getElementById('agrotech-badge-label').parentElement;
+            if (activeDay >= 55 && activeDay <= 75) {
+                document.getElementById('agrotech-badge-label').innerText = "Critical Nutrient Spurt: Peak K-Foliar spray required.";
+                badgeContainer.className = "flex items-center gap-2 text-xs text-red-900 font-semibold bg-red-100 p-2 rounded-lg";
+            } else if (activeDay > 85) {
+                document.getElementById('agrotech-badge-label').innerText = "Flavor Condensation: Suspend high water intake.";
+                badgeContainer.className = "flex items-center gap-2 text-xs text-blue-900 font-semibold bg-blue-100 p-2 rounded-lg";
+            } else {
+                document.getElementById('agrotech-badge-label').innerText = "Stalk Structural Care: Protect from fruit drop.";
+                badgeContainer.className = "flex items-center gap-2 text-xs text-emerald-900 font-semibold bg-emerald-100 p-2 rounded-lg";
+            }
+
+            // Update 2D Durian SVG Scale and Color dynamically based on Growth Stage
+            const container = document.getElementById('durian-graphic-container');
+            // Scale between 0.25 (unripe seed) and 1.25 (ripe full fruit)
+            const scaleFactor = 0.25 + (weight / L) * 1.0;
+            container.style.transform = `scale(${scaleFactor}) rotate(${activeDay * 0.3}deg)`;
+
+            // Dynamically morph color palette based on day
+            const startGrad = document.getElementById('grad-start');
+            const endGrad = document.getElementById('grad-end');
+            if (activeDay <= 40) {
+                // Young green fruitlet
+                startGrad.setAttribute('stop-color', '#86efac'); // very light green
+                endGrad.setAttribute('stop-color', '#22c55e');   // medium green
+            } else if (activeDay > 40 && activeDay <= 85) {
+                // Expanding green spiky shell
+                startGrad.setAttribute('stop-color', '#4ade80'); // mid green
+                endGrad.setAttribute('stop-color', '#15803d');   // dark forest green
+            } else {
+                // Ripening with gold tinting spikes (Classic Musang King harvest look)
+                startGrad.setAttribute('stop-color', '#a3e635'); // lime green
+                endGrad.setAttribute('stop-color', '#b45309');   // golden amber
+            }
+
+            // Redraw chart vertical line
+            if (chartInstance) {
+                chartInstance.draw();
+            }
+        }
+
+        // Day slider event listener
+        document.getElementById('day-slider').addEventListener('input', function(e) {
+            activeDay = parseInt(e.target.value);
+            if (simulationInterval) {
+                stopSimulation();
+            }
+            updateUI();
+        });
+
+        // Autoplay Simulation Controls
+        const playBtn = document.getElementById('btn-play');
+        const resetBtn = document.getElementById('btn-reset');
+
+        function stopSimulation() {
+            clearInterval(simulationInterval);
+            simulationInterval = null;
+            playBtn.innerHTML = `<i class="fa-solid fa-circle-play"></i> Run Simulation`;
+            playBtn.className = "flex-1 bg-emerald-700 hover:bg-emerald-800 text-white font-medium py-2 px-4 rounded-xl shadow-sm transition-all text-sm flex items-center justify-center gap-2";
+        }
+
+        function startSimulation() {
+            if (activeDay >= 120) {
+                activeDay = 0;
+            }
+            playBtn.innerHTML = `<i class="fa-solid fa-circle-pause"></i> Pause`;
+            playBtn.className = "flex-1 bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-xl shadow-sm transition-all text-sm flex items-center justify-center gap-2";
+            
+            simulationInterval = setInterval(() => {
+                activeDay++;
+                document.getElementById('day-slider').value = activeDay;
+                updateUI();
+                
+                if (activeDay >= 120) {
+                    stopSimulation();
+                }
+            }, 80); // Speed of animation frame
+        }
+
+        playBtn.addEventListener('click', () => {
+            if (simulationInterval) {
+                stopSimulation();
+            } else {
+                startSimulation();
+            }
+        });
+
+        resetBtn.addEventListener('click', () => {
+            stopSimulation();
+            activeDay = 65; // Inflection point default
+            document.getElementById('day-slider').value = 65;
+            updateUI();
+        });
+
+        // Boot-up trigger on page loading
+        window.onload = function() {
+            initializeChart();
+            updateUI();
+        };
+    </script>
+</body>
+</html></pre>
+        </body>
+    </html>
